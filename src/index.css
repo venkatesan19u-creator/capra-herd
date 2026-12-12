@@ -1,0 +1,362 @@
+@import "tailwindcss";
+
+:root {
+  --bg-oled: #1f2a36;
+  --ios-blue: #0a84ff;
+  --ios-emerald: #30d158;
+  --ios-secondary: #98a2b3;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif;
+  letter-spacing: -0.015em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: dark;
+}
+
+body {
+  background-color: #1f2a36;
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 220ms ease, color 220ms ease;
+}
+
+.ios-title {
+  letter-spacing: -0.02em;
+}
+
+.font-mono-tabular {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* iOS 26 Liquid Glass Card & Container Surface */
+.ios-glass {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.36);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.42),
+    inset 0 -1px 1px rgba(255, 255, 255, 0.16),
+    0 12px 32px rgba(0, 0, 0, 0.28);
+}
+
+/* iOS 26 Liquid Glass Capsule Dock & Segmented Shell */
+.ios-dock-capsule {
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.5),
+    inset 0 -1px 1px rgba(255, 255, 255, 0.2),
+    0 10px 28px rgba(0, 0, 0, 0.28);
+}
+
+/* iOS 26 Liquid Glass Stadium Pill Button */
+.ios-pill {
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.5),
+    inset 0 -1px 1px rgba(255, 255, 255, 0.2),
+    0 10px 28px rgba(0, 0, 0, 0.28);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    transform 140ms ease,
+    box-shadow 180ms ease;
+}
+
+.ios-pill:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.ios-pill:active {
+  background: rgba(255, 255, 255, 0.26);
+  transform: scale(0.97);
+}
+
+/* iOS 26 Luminous Liquid Glass Primary Action Capsule */
+.ios-blue-btn,
+.ios-emerald-btn {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.48);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.56),
+    inset 0 -1px 1px rgba(255, 255, 255, 0.22),
+    0 10px 28px rgba(0, 0, 0, 0.28);
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    transform 140ms ease,
+    box-shadow 180ms ease;
+}
+
+.ios-blue-btn:hover,
+.ios-emerald-btn:hover {
+  background: rgba(255, 255, 255, 0.27);
+}
+
+.ios-blue-btn:active,
+.ios-emerald-btn:active {
+  background: rgba(255, 255, 255, 0.34);
+  transform: scale(0.97);
+}
+
+/* iOS 26 Inner Active Selection Lens (Matches Reference Nested Capsule) */
+.ios-dock-active {
+  background: rgba(255, 255, 255, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  box-shadow:
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.32),
+    0 4px 12px rgba(0, 0, 0, 0.18);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+[data-lens="dark"] .ios-dock-active {
+  background: rgba(0, 0, 0, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow:
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.2),
+    0 4px 14px rgba(0, 0, 0, 0.22);
+}
+
+/* Readable crisp white text over atmospheric scenic glass */
+.theme-scenic .ios-glass {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.24);
+}
+
+.theme-scenic .text-\[\#8E8E93\] {
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.theme-scenic .text-\[\#D1D1D6\] {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* iOS 26 Lock Screen Circular 72x72 Frosted Glass PIN Key */
+.ios-pin-key {
+  width: 72px;
+  height: 72px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.5),
+    inset 0 -1px 1px rgba(255, 255, 255, 0.2),
+    0 10px 28px rgba(0, 0, 0, 0.28);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+  transition:
+    background-color 140ms ease,
+    transform 120ms ease,
+    border-color 140ms ease;
+}
+
+.ios-pin-key:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.ios-pin-key:active {
+  background: rgba(255, 255, 255, 0.34);
+  transform: scale(0.95);
+}
+
+/* Modal Backdrop stays dimmed for legible floating glass sheet */
+.ios-modal-backdrop {
+  background-color: rgba(8, 12, 18, 0.56);
+}
+
+/* =====================================================================
+   Adaptive Light Mode / Bright Custom Background Overrides (.theme-light)
+   ===================================================================== */
+.theme-light {
+  color: #111827;
+  color-scheme: light;
+}
+
+.theme-light .ios-glass {
+  background: rgba(255, 255, 255, 0.58);
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border-color: rgba(255, 255, 255, 0.72);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.96),
+    inset 0 -1px 1px rgba(15, 23, 42, 0.06),
+    0 12px 30px rgba(15, 23, 42, 0.1);
+}
+
+.theme-light .ios-dock-capsule {
+  background: rgba(255, 255, 255, 0.56);
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border-color: rgba(255, 255, 255, 0.78);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.96),
+    inset 0 -1px 1px rgba(15, 23, 42, 0.08),
+    0 10px 28px rgba(15, 23, 42, 0.12);
+}
+
+.theme-light .ios-pill {
+  background: rgba(255, 255, 255, 0.68);
+  border-color: rgba(255, 255, 255, 0.85);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.98),
+    inset 0 -1px 1px rgba(15, 23, 42, 0.06),
+    0 6px 18px rgba(15, 23, 42, 0.09);
+  text-shadow: none;
+}
+
+.theme-light .ios-pill:hover {
+  background: rgba(255, 255, 255, 0.86);
+}
+
+.theme-light .ios-pill:active {
+  background: rgba(255, 255, 255, 0.96);
+  transform: scale(0.97);
+}
+
+.theme-light .ios-blue-btn,
+.theme-light .ios-emerald-btn {
+  background: rgba(255, 255, 255, 0.84);
+  border-color: rgba(15, 23, 42, 0.18);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 1),
+    0 8px 22px rgba(15, 23, 42, 0.11);
+  color: #111827;
+  text-shadow: none;
+}
+
+.theme-light .ios-blue-btn:hover,
+.theme-light .ios-emerald-btn:hover {
+  background: rgba(255, 255, 255, 0.96);
+}
+
+.theme-light .ios-dock-active,
+.theme-light[data-lens="dark"] .ios-dock-active {
+  background: rgba(0, 0, 0, 0.08);
+  border-color: rgba(15, 23, 42, 0.12);
+  box-shadow:
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.7),
+    0 4px 12px rgba(15, 23, 42, 0.08);
+  text-shadow: none;
+}
+
+.theme-light .ios-pin-key {
+  background: rgba(255, 255, 255, 0.72);
+  border-color: rgba(255, 255, 255, 0.85);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.96),
+    0 8px 20px rgba(15, 23, 42, 0.1);
+  color: #111827;
+  text-shadow: none;
+}
+
+.theme-light .ios-pin-key:hover {
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.theme-light .text-white {
+  color: #111827;
+}
+
+.theme-light .hover\:text-white:hover {
+  color: #111827;
+}
+
+.theme-light .text-\[\#8E8E93\] {
+  color: #4b5563;
+}
+
+.theme-light .text-\[\#D1D1D6\] {
+  color: #374151;
+}
+
+.theme-light .text-\[\#30D158\] {
+  color: #059669;
+}
+
+.theme-light .text-\[\#FF9F0A\] {
+  color: #d97706;
+}
+
+/* Preserve white text inside solid semantic destructive/badge pills when needed */
+.theme-light .bg-\[\#FF453A\],
+.theme-light .bg-\[\#FF453A\].text-white,
+.theme-light .ios-preserve-white,
+.theme-light .ios-preserve-white .text-white {
+  color: #ffffff;
+}
+
+.theme-light .bg-black\/35,
+.theme-light .bg-black\/40,
+.theme-light .bg-black\/50,
+.theme-light .bg-black\/55 {
+  background-color: rgba(255, 255, 255, 0.58);
+}
+
+.theme-light .bg-\[\#1C1C1E\],
+.theme-light .bg-\[\#1C1C1E\]\/75 {
+  background-color: rgba(255, 255, 255, 0.86);
+}
+
+.theme-light .bg-white\/\[0\.04\],
+.theme-light .bg-white\/\[0\.05\],
+.theme-light .bg-white\/\[0\.06\],
+.theme-light .bg-white\/\[0\.08\],
+.theme-light .bg-white\/5,
+.theme-light .bg-white\/8,
+.theme-light .bg-white\/10 {
+  background-color: rgba(15, 23, 42, 0.05);
+}
+
+.theme-light .border-white\/10,
+.theme-light .border-white\/12,
+.theme-light .border-white\/15,
+.theme-light .border-white\/20,
+.theme-light .border-white\/25 {
+  border-color: rgba(15, 23, 42, 0.14);
+}
+
+.theme-light input::placeholder,
+.theme-light textarea::placeholder {
+  color: #6b7280;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

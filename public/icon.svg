@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#090A0F"/>
+  <rect x="8" y="8" width="112" height="112" rx="24" fill="url(#glass)" stroke="url(#rim)" stroke-width="2"/>
+  <path d="M40 44C40 33 49 24 62 24C67 24 72 26 76 29C79 25 84 23 90 23C86 30 85 36 86 42L96 48C92 52 87 54 82 54L78 72C77 80 71 88 64 95C59 100 52 103 48 103C46 103 45 99 47 94C42 92 38 87 38 80L35 66L28 58C33 55 37 50 40 44Z" fill="url(#emblem)" stroke="#A7F3D0" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="56" cy="54" r="3.5" fill="#090A0F"/>
+  <defs>
+    <linearGradient id="glass" x1="16" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#141B26"/>
+      <stop offset="1" stop-color="#0B1018"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10B981" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="emblem" x1="34" y1="24" x2="92" y2="102" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34D399"/>
+      <stop offset="0.55" stop-color="#10B981"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+</svg>
